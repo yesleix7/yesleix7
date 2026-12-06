@@ -46,5 +46,6 @@ Projeto pessoal em desenvolvimento utilizando Python e SQLite, com foco no geren
 ### 🌐 Onde me encontrar
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yesleix7)
-
+- 💼 LinkedIn:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeslei-cavalcante-898837446/)
 <!-- Adicione seu LinkedIn aqui quando tiver a URL pública do perfil -->
